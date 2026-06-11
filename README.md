@@ -14,9 +14,9 @@
 
 ## 🧑‍💻 关于我
 
-北京的一名后端工程师，专注于**网络安全**与**云原生**基础设施建设。目前深度参与 [roomasec-dev](https://github.com/roomasec-dev) 组织，主导构建零信任网络访问（ZTNA）平台。
+北京的一名后端工程师，专注于**网络安全**与**云原生**基础设施建设。深度参与 [roomasec-dev](https://github.com/roomasec-dev) 组织，主导构建零信任网络访问（ZTNA）平台与威胁情报体系。
 
-技术上务实，代码上认真。从 2015 年起持续在 GitHub 耕耘，历经 PHP 框架开发到 Go 微服务，再到 AI Agent 基础设施的演进之路。
+技术上务实，代码上认真。从 2015 年起持续在 GitHub 耕耘，历经 PHP 框架开发到 Go 微服务，再到 AI Agent 基础设施与安全分析的演进之路。
 
 ---
 
@@ -53,15 +53,17 @@
 
 ## 🚀 正在构建
 
-在 [@roomasec-dev](https://github.com/roomasec-dev) 参与构建一套面向企业的网络安全平台：
+在 [@roomasec-dev](https://github.com/roomasec-dev) 参与构建一套面向企业的网络安全平台（96 个仓库）：
 
 | 方向 | 项目 | 简介 |
 |------|------|------|
-| 🔐 零信任 | `ztna-api` / `ztna-dynamic-control` / `ztna-filter` | 零信任网络访问（ZTNA）完整平台，含 API 服务、动态控制平面与应用管控网关 |
-| 🤖 AI 基础设施 | `ai-agent` / `ai-console` | 具备生产级可观测性的 AI Agent 基座与云原生控制台 UI |
-| 👤 身份与权限 | `account_service` / `fastabac` | 统一身份授权服务（RBAC），以及 ABAC Go 实现 |
-| 📊 数据与统计 | `ztna-statistical-center` | 统一接收结构化日志与指标，兼容 MySQL · PostgreSQL · MongoDB |
-| 🌐 网络基础库 | `net-common` | 从零构建的 Go 网络公共库，供平台各服务复用 |
+| 🔐 零信任 | `ztna-api` / `ztna-dynamic-control` / `ztna-edge` / `ztna-connector` / `ztna-connector-manager` / `ztna-edge-manager` / `ztna-filter` / `ztna-dns` / `ztna-clientless` / `ztna-iam-api` / `ztna-health` | ZTNA 完整平台：管控面、动态控制引擎、边缘节点、连接器、应用管控、DNS 解析、无客户端代理、统一认证与健康检测 |
+| 👤 身份与权限 | `account_service` / `fastabac` / `tenant-service` / `admin-validate` | 统一身份授权服务（RBAC）、ABAC Go 实现、租户中心与管理校验 |
+| 📊 XDR 数据 | `xdr-storage` / `xdr-router` / `xdr-search` / `ztna-statistical-center` | XDR 数据存储、路由、检索与统一统计中心 |
+| 🛡 安全服务 | `edr-service` / `device-fingerprint` / `file-identifier` | 终端安全服务、设备指纹与文件识别 |
+| 🤖 Agent 平台 | `one-agent` / `device-activation` / `app-store` / `content-publish` / `upload-sync` / `self-update` | 客户端 Agent 基础服务：设备激活、应用商店、内容发布、同步与自更新 |
+| 🌐 网络基础库 | `net-common` | 从零构建的 Go 网络公共库 |
+| ⚙️ 平台支撑 | `common_libs` / `app-builder` / `platform-common` / `platform-paas-deploy` / `sase-indicator-stat` | 公共基础库、应用构建器、平台公共库、PaaS 部署与 SASE 指标统计 |
 
 ---
 
@@ -69,11 +71,16 @@
 
 ### 🔒 [jh](https://github.com/yuwenlong/jh) `私有`
 
-> 基于 Go + Gin + SQLite + WebSocket 的类 MUD 多人在线文字游戏框架
+> 一个武侠题材的全栈 Web 在线聊天社区，融合江湖 RPG 成长要素与实时聊天
 
-- 包含战斗、养成、任务、社交等完整系统
-- 适合构建中轻度的 MUD 游戏
-- 纯 Go 实现，WebSocket 实时通信
+- 基于 Go + Gin + SQLite + WebSocket 的全栈实现，浏览器即可访问，无需客户端
+- WebSocket 多房间实时聊天
+- 完整武侠角色体系（武学/内力/体力/攻击/防御等属性）× 等级 × 装备 × 武功招式
+- 战斗系统：PK 切磋、决斗、点穴/解穴、疗伤复活
+- 经济系统：银行存取转账、股票市场、赌场（骰子·赛马）、当铺
+- 社交系统：结婚、门派、BBS 论坛、日记、私信、NPC 对话
+- 休闲玩法：家园种植、宠物养成、泡点闭关、打工签到
+- 完整管理后台：排行榜、防沉迷、脏词过滤
 
 ### [jh-build](https://github.com/yuwenlong/jh-build)
 
@@ -81,6 +88,20 @@
 
 - 自动化构建与发布
 - Docker 镜像编排
+
+### [glm-sniper](https://github.com/yuwenlong/glm-sniper)
+
+> 🏴‍☠️ 智谱 GLM Coding Plan 自动抢购工具 — 每日 10:00 准时出击
+
+- Playwright 驱动，浏览器自动化
+- 支持定时任务、消息通知
+
+### [CopilotLens](https://github.com/yuwenlong/CopilotLens)
+
+> GitHub Copilot 使用情况分析与可视化工具
+
+- 分析 Copilot 的使用数据
+- 可视化展示使用趋势
 
 ### [longphp](https://github.com/yuwenlong/longphp)
 
@@ -102,23 +123,24 @@
 
 ## 📈 数据统计
 
-> 数据来源：GitHub API（含 @roomasec-dev 企业私有库），随时间自动更新
+> 数据来源：GitHub API（含 @roomasec-dev 企业私有库），数据自动更新
 
 | 指标 | 数值 |
 |------|------|
 | ⏳ GitHub 年限 | 11 年（2015 ~ 今） |
-| 📦 参与组织仓库 | 80+ 个（@roomasec-dev） |
-| 🔥 年度贡献 | 持续活跃 |
-| 💬 年度 Commit | 400+ 次 |
-| 🐛 年度 Issue | 20+ 个 |
+| 📦 参与组织仓库 | 96 个（@roomasec-dev） |
+| 🔥 年度贡献 | 637 次（Commit/Issue/PR 合计） |
+| 💬 年度 Commit | 611 次 |
+| 🐛 年度 Issue | 23 个 |
+| 🚀 年度 PR | 3 个 |
 
 **语言占比（按组织仓库数）**
 
 ```
-Go           ████████████████████████████████████░░░░░░░  76.7%
-Shell        ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   5.5%
-TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.1%
-Others       ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13.7%
+Go           ██████████████████████████████████████░░░░░  80.2%
+Shell        ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.2%
+TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.2%
+Others       █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  11.5%
 ```
 
 <div align="center">
