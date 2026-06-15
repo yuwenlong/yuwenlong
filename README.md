@@ -89,13 +89,6 @@
 - 自动化构建与发布
 - Docker 镜像编排
 
-### [glm-sniper](https://github.com/yuwenlong/glm-sniper)
-
-> 🏴‍☠️ 智谱 GLM Coding Plan 自动抢购工具 — 每日 10:00 准时出击
-
-- Playwright 驱动，浏览器自动化
-- 支持定时任务、消息通知
-
 ### [CopilotLens](https://github.com/yuwenlong/CopilotLens)
 
 > GitHub Copilot 使用情况分析与可视化工具
