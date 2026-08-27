@@ -94,9 +94,11 @@
 
 ### [claude-pi-plugin](https://github.com/yuwenlong/claude-pi-plugin)
 
-> Pi Agent 的 Claude 兼容插件
+> Claude Code 插件：用斜杠命令直接驱动 Pi 编程智能体，Claude 当工头，Pi 当班组
 
-- JavaScript 实现的 Pi 编码代理扩展
+- `/claude-pi:ask` 一次性提问、`/claude-pi:spawn` 拉起常驻 agent、`/claude-pi:steer` 干活途中插话纠偏
+- 常驻 agent 各自独立、并行推进、保留上下文，不刷主会话的屏
+- 运行时零第三方依赖，仅用 Node 内置模块，装完即用
 
 ### [CopilotLens](https://github.com/yuwenlong/CopilotLens)
 
