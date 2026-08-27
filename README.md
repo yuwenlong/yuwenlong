@@ -148,7 +148,7 @@ Others       ██████░░░░░░░░░░░░░░░░�
 
 <div align="center">
 
-[![GitHub 统计](https://github-readme-stats.vercel.app/api?username=yuwenlong&show_icons=true&theme=dark&count_private=true&hide_title=true)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub 统计](https://github-readme-stats-sigma-five.vercel.app/api?username=yuwenlong&show_icons=true&theme=dark&count_private=true&hide_title=true)](https://github.com/anuraghazra/github-readme-stats)
 </div>
 
 ---
