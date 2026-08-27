@@ -53,17 +53,20 @@
 
 ## 🚀 正在构建
 
-在 [@roomasec-dev](https://github.com/roomasec-dev) 参与构建一套面向企业的网络安全平台（96 个仓库）：
+在 [@roomasec-dev](https://github.com/roomasec-dev) 参与构建一套面向企业的网络安全平台（99 个仓库）：
 
 | 方向 | 项目 | 简介 |
 |------|------|------|
-| 🔐 零信任 | `ztna-api` / `ztna-dynamic-control` / `ztna-edge` / `ztna-connector` / `ztna-connector-manager` / `ztna-edge-manager` / `ztna-filter` / `ztna-dns` / `ztna-clientless` / `ztna-iam-api` / `ztna-health` | ZTNA 完整平台：管控面、动态控制引擎、边缘节点、连接器、应用管控、DNS 解析、无客户端代理、统一认证与健康检测 |
-| 👤 身份与权限 | `account_service` / `fastabac` / `tenant-service` / `admin-validate` | 统一身份授权服务（RBAC）、ABAC Go 实现、租户中心与管理校验 |
-| 📊 XDR 数据 | `xdr-storage` / `xdr-router` / `xdr-search` / `ztna-statistical-center` | XDR 数据存储、路由、检索与统一统计中心 |
-| 🛡 安全服务 | `edr-service` / `device-fingerprint` / `file-identifier` | 终端安全服务、设备指纹与文件识别 |
-| 🤖 Agent 平台 | `one-agent` / `device-activation` / `app-store` / `content-publish` / `upload-sync` / `self-update` | 客户端 Agent 基础服务：设备激活、应用商店、内容发布、同步与自更新 |
-| 🌐 网络基础库 | `net-common` | 从零构建的 Go 网络公共库 |
-| ⚙️ 平台支撑 | `common_libs` / `app-builder` / `platform-common` / `platform-paas-deploy` / `sase-indicator-stat` | 公共基础库、应用构建器、平台公共库、PaaS 部署与 SASE 指标统计 |
+| 🔐 零信任 & SASE | `ztna-pop` / `ztna-console-service` / `ztna-wire` / `ztna-sdk-wire` / `ztna-log-consumer` / `sase-openapi` / `sase-console-service` / `endpoint-based-gateway` | ZTNA/SASE 平台：接入点、管控服务、数据面通道、SDK、日志消费与开放 API |
+| 👤 身份与权限 | `account_service` / `fastabac` / `tenant-service` / `security-identity-service` / `capacity_service` | 统一身份授权（RBAC）、ABAC Go 实现、租户中心与容量编排 |
+| 📊 XDR 数据 | `xdr-storage` / `xdr-router` / `xdr-search` / `x_xdr_runtime` | XDR 数据存储、路由、检索与运行时 |
+| 🛡 EDR 终端安全 | `edr-service` / `edr-events-storage` / `biz-edr-data` / `romav` / `ts-edr-cli` | 终端安全服务、事件持久化、反病毒引擎与命令行工具 |
+| 🕵️ 威胁情报 | `intel-hub` / `threat-intel-gateway` / `threat-intel-lookup` / `osint-crawler` / `rulehub` / `ruleplane` / `sip-taskhub` | 多租户威胁情报汇聚治理、查询网关、OSINT 采集与规则治理编译 |
+| 🧪 样本分析 | `prime` / `sample-ingest` / `deepinsight` / `spectra` | 棱镜恶意样本分析平台、样本接入分片上传与 AI-Native NDR |
+| 🤖 Agent 平台 | `one-agent` / `device-activation` / `app-store` / `content-publish` / `upload-sync` / `self-update` / `webshell-go` | 客户端 Agent 基础服务：设备激活、应用商店、内容发布、同步、自更新与浏览器终端桥 |
+| 🌐 网络基础库 | `net-common` / `alpc-go` | 从零构建的 Go 网络公共库与 Windows ALPC Go 原生支持 |
+| 🧠 AI 基础设施 | `ai-agent` / `rm_seer` / `mcp-qax-hunter` / `sip-mcp-server` | AI Agent 基座、先知 AI 模块与威胁情报 MCP 服务 |
+| ⚙️ 平台支撑 | `common_libs` / `common_protos` / `app-builder` / `platform-common` / `platform-paas-deploy` / `sase-indicator-stat` | 公共基础库、统一 proto、应用构建器、PaaS 部署与 SASE 指标统计 |
 
 ---
 
@@ -88,6 +91,12 @@
 
 - 自动化构建与发布
 - Docker 镜像编排
+
+### [claude-pi-plugin](https://github.com/yuwenlong/claude-pi-plugin)
+
+> Pi Agent 的 Claude 兼容插件
+
+- JavaScript 实现的 Pi 编码代理扩展
 
 ### [CopilotLens](https://github.com/yuwenlong/CopilotLens)
 
@@ -121,19 +130,20 @@
 | 指标 | 数值 |
 |------|------|
 | ⏳ GitHub 年限 | 11 年（2015 ~ 今） |
-| 📦 参与组织仓库 | 96 个（@roomasec-dev） |
-| 🔥 年度贡献 | 637 次（Commit/Issue/PR 合计） |
-| 💬 年度 Commit | 611 次 |
-| 🐛 年度 Issue | 23 个 |
-| 🚀 年度 PR | 3 个 |
+| 📦 参与组织仓库 | 99 个（@roomasec-dev） |
+| 🔥 年度贡献 | 567 次（Commit/Issue/PR 合计） |
+| 💬 年度 Commit | 520 次 |
+| 🐛 年度 Issue | 27 个 |
+| 🚀 年度 PR | 6 个 |
 
 **语言占比（按组织仓库数）**
 
 ```
-Go           ██████████████████████████████████████░░░░░  80.2%
-Shell        ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.2%
-TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.2%
-Others       █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  11.5%
+Go           ███████████████████████████████░░░░░░░░░░░░░  69.7%
+TypeScript   ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.1%
+Shell        ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   5.1%
+Rust         ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.0%
+Others       ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13.1%
 ```
 
 <div align="center">
