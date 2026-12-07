@@ -2,7 +2,11 @@
 
 # 于文龙 · Yu Wenlong
 
-[![个人博客](https://img.shields.io/badge/Blog-yuwenlong.cn-blue?style=flat-square&logo=safari&logoColor=white)](https://www.yuwenlong.cn)
+**北京 · 后端工程师**
+
+网络安全 · 云原生基础设施 · AI Agent
+
+[![个人网站](https://img.shields.io/badge/Website-yuwenlong.cn-blue?style=flat-square&logo=safari&logoColor=white)](https://www.yuwenlong.cn)
 [![GitHub](https://img.shields.io/badge/GitHub-yuwenlong-181717?style=flat-square&logo=github)](https://github.com/yuwenlong)
 [![Organization](https://img.shields.io/badge/Org-roomasec--dev-red?style=flat-square&logo=github)](https://github.com/roomasec-dev)
 ![Location](https://img.shields.io/badge/📍-北京-green?style=flat-square)
@@ -14,9 +18,9 @@
 
 ## 🧑‍💻 关于我
 
-北京的一名后端工程师，专注于**网络安全**与**云原生**基础设施建设。深度参与 [roomasec-dev](https://github.com/roomasec-dev) 组织，主导构建零信任网络访问（ZTNA）平台与威胁情报体系。
+我在 [roomasec-dev](https://github.com/roomasec-dev) 参与企业网络安全平台建设，主导构建零信任网络访问（ZTNA）平台与威胁情报体系。
 
-技术上务实，代码上认真。从 2015 年起持续在 GitHub 耕耘，历经 PHP 框架开发到 Go 微服务，再到 AI Agent 基础设施与安全分析的演进之路。
+技术上务实，代码上认真。2015 年加入 GitHub，从 PHP 框架开发做起，后来构建 Go 微服务，现在也在做 AI Agent 基础设施与安全分析。
 
 ---
 
@@ -53,7 +57,7 @@
 
 ## 🚀 正在构建
 
-在 [@roomasec-dev](https://github.com/roomasec-dev) 参与构建一套面向企业的网络安全平台（99 个仓库）：
+在 [@roomasec-dev](https://github.com/roomasec-dev) 参与构建一套面向企业的网络安全平台。2026-12-07 查询时，认证账号可见的组织仓库共 122 个（含私有仓库）。
 
 | 方向 | 项目 | 简介 |
 |------|------|------|
@@ -85,14 +89,14 @@
 - 休闲玩法：家园种植、宠物养成、泡点闭关、打工签到
 - 完整管理后台：排行榜、防沉迷、脏词过滤
 
-### [jh-build](https://github.com/yuwenlong/jh-build)
+### 🏮 [江湖聊天室 Go 版（jh-build）](https://github.com/yuwenlong/jh-build)
 
-> jh 游戏的 CI/CD 构建与部署流水线
+> 江湖聊天室 Go 版的发布与独立部署入口
 
-- 自动化构建与发布
-- Docker 镜像编排
+- 提供 Windows 和 Linux 的 x64 与 ARM64 成品。[下载最新版](https://github.com/yuwenlong/jh-build/releases/latest)
+- 附独立部署指南。Linux 可用 systemd 配置常驻运行，Windows 可用任务计划程序开机启动。
 
-### [claude-pi-plugin](https://github.com/yuwenlong/claude-pi-plugin)
+### 🤖 [claude-pi-plugin](https://github.com/yuwenlong/claude-pi-plugin)
 
 > Claude Code 插件：用斜杠命令直接驱动 Pi 编程智能体，Claude 当工头，Pi 当班组
 
@@ -100,16 +104,16 @@
 - 常驻 agent 各自独立、并行推进、保留上下文，不刷主会话的屏
 - 运行时零第三方依赖，仅用 Node 内置模块，装完即用
 
-### [CopilotLens](https://github.com/yuwenlong/CopilotLens)
+### 📊 [CopilotLens](https://github.com/yuwenlong/CopilotLens)
 
 > GitHub Copilot 使用情况分析与可视化工具
 
-- 分析 Copilot 的使用数据
-- 可视化展示使用趋势
+- 通过 GitHub Billing API 同步企业 Copilot 的 AI Credits 用量
+- 按用户和模型分析用量，可视化展示使用趋势
 
-### [longphp](https://github.com/yuwenlong/longphp)
+### 🐘 [longphp](https://github.com/yuwenlong/longphp)
 
-> 一个简单的 PHP 开发框架
+> 一个零依赖的 PHP MVC 开发框架
 
 - 支持 CLI 与 WEB 双模式
 - 遵循驼峰命名的路由约定
@@ -117,39 +121,80 @@
 - 日志模块支持 `info` / `error` / `warn`
 - 协议：木兰宽松许可证 v2
 
-### [gfwlist](https://github.com/yuwenlong/gfwlist)
+### 🖥️ [agy-hud](https://github.com/yuwenlong/agy-hud)
+
+> Google Antigravity CLI（`agy`）实时终端状态栏（fork）
+
+- 显示多服务商额度和上下文用量
+- 展示 Git 工作区状态、工具调用与子代理活动
+
+### 🖥️ [codex-hud](https://github.com/yuwenlong/codex-hud)
+
+> Codex CLI 终端状态面板
+
+### 🖥️ [pi-hud](https://github.com/yuwenlong/pi-hud)
+
+> Pi 和 Oh My Pi 终端状态栏
+
+### 🌐 [gfwlist](https://github.com/yuwenlong/gfwlist)
 
 > The one and only one gfwlist here
 
-- 长期维护的 gfwlist 订阅源
+- 上游 gfwlist 项目的 fork，提供 gfwlist 订阅规则
 
 ---
 
 ## 📈 数据统计
 
-> 数据来源：GitHub API（含 @roomasec-dev 企业私有库），数据自动更新
+> 更新于 2026-12-07。累计贡献取自 GitHub GraphQL 贡献日历，统计本次查询账号可见的贡献，范围从账号创建到北京时间 2026-12-07 14:59:13。
+>
+> 仓库数据取自 GitHub REST API。个人仓库统计 `yuwenlong` 名下仓库，组织仓库统计本次查询账号可见的 `roomasec-dev` 仓库，两者均含私有仓库。
 
 | 指标 | 数值 |
 |------|------|
-| ⏳ GitHub 年限 | 11 年（2015 ~ 今） |
-| 📦 参与组织仓库 | 99 个（@roomasec-dev） |
-| 🔥 年度贡献 | 567 次（Commit/Issue/PR 合计） |
-| 💬 年度 Commit | 520 次 |
-| 🐛 年度 Issue | 27 个 |
-| 🚀 年度 PR | 6 个 |
+| ⏳ GitHub 年限 | 11 年（2015-03-19 加入） |
+| 🗂️ 个人仓库 | 15 个（12 个公开、3 个私有，共含 5 个 fork） |
+| 📦 可见组织仓库 | 122 个（@roomasec-dev） |
+| 🔥 累计贡献（GitHub 贡献日历） | 3,163 次 |
+| 💬 累计 Commit | 其中 3,054 次 |
+| 🐛 累计 Issue | 其中 76 个 |
+| 🚀 累计 PR | 其中 14 个 |
 
-**语言占比（按组织仓库数）**
+### 🗃️ 个人仓库主语言
 
+以全部 15 个个人仓库为分母。
+
+```text
+JavaScript   ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  26.7%   4 个
+TypeScript   █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  20.0%   3 个
+Go           ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13.3%   2 个
+PHP          ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   6.7%   1 个
+Others       ███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  33.3%   5 个
 ```
-Go           ███████████████████████████████░░░░░░░░░░░░░  69.7%
-TypeScript   ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.1%
-Shell        ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   5.1%
-Rust         ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.0%
-Others       ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13.1%
+
+其他包括 C 和 Python 各 1 个（各 6.7%），以及 3 个无主语言的仓库（20.0%）。
+
+### 🏢 组织仓库主语言
+
+以全部 122 个可见组织仓库为分母。
+
+```text
+Go           ██████████████████████████████░░░░░░░░░░░░░░  68.0%  83 个
+TypeScript   ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.2%  10 个
+Shell        █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   3.3%   4 个
+Rust         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   3.3%   4 个
+Others       ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  17.2%  21 个
 ```
+
+其他包括 JavaScript 5 个（4.1%）、Python 4 个（3.3%）、C 和 Vue 各 2 个（各 1.6%）、CSS 1 个（0.8%），以及 7 个无主语言的仓库（5.7%）。
+
+两张图的占比均独立四舍五入至一位小数。
 
 ---
 
 ## 🏅 成就
+
 - 🦈 **Pull Shark** — 持续通过 Pull Request 推动代码合并
 - 🌌 **Arctic Code Vault Contributor** — 代码已存入北极代码保险库
+
+[查看 GitHub 成就](https://github.com/yuwenlong?tab=achievements)
